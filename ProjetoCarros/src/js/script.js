@@ -9,7 +9,7 @@ let imagens=[
 ];
 //DECLARANDO AS VARAIVEIS
 let i =0;
-let tempo =5000;
+let tempo =1000;
 
 //CRIANDO A FUNÇÃO DO SLIDESHOW
 
